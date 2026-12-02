@@ -20,6 +20,62 @@ body {
     
 }
 
+#body5 {
+    min-height: 100vh;
+    overflow-y: auto;
+    background-image: url(../obrazky/metallica-saudi-arabia-footage-1392x884.jpg);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+#body5 section:last-of-type {
+    box-sizing: border-box;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10rem 1.5rem 3rem;
+}
+
+#body5 section:last-of-type main {
+    box-sizing: border-box;
+    width: min(100%, 850px);
+    margin: 0 auto;
+    padding: clamp(1.5rem, 4vw, 3rem);
+    color: #f5f5f5;
+    text-align: center;
+    background: rgba(8, 8, 8, 0.82);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 12px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(5px);
+}
+
+#history {
+    margin: 0 0 1.5rem;
+    color: #fff;
+    font-family: meeeetal, sans-serif;
+    font-size: clamp(2.5rem, 7vw, 4.5rem);
+    letter-spacing: 0.08em;
+    text-shadow: 0 0 10px rgba(190, 0, 0, 0.9), 0 0 28px rgba(190, 0, 0, 0.55);
+}
+
+#history-text,
+#body5 section:last-of-type main p {
+    max-width: 70ch;
+    margin: 0 auto 1.25rem;
+    color: #f0eeee;
+    font-family: Arial, sans-serif;
+    font-size: clamp(1rem, 1.5vw, 1.15rem);
+    line-height: 1.8;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9);
+}
+
+#body5 section:last-of-type main p:last-child {
+    margin-bottom: 0;
+}
+
 
 
 nav {
@@ -133,11 +189,12 @@ nav > img:hover {
 }
 
 #ride-img {
-    width: 100rem;
+    width: 130rem;
     justify-content: center;
     align-items: center;
     display: flex;
-    margin-top: -25rem;
+    margin-top: -30rem;
+    
     height: auto;
     z-index: -1;
     
@@ -337,19 +394,6 @@ nav > a > img:hover {
     transform: translate(-50%, -50%);
     z-index: 10;
 }
-#zpatky {
-    position: absolute;
-    top: -40%;
-    left: 2%;
-    
-    padding: 0.5rem 1rem;
-    font-size: 1rem;
-    background-color: #ff0000;
-    color: #fff;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
-}
 #body3 {
     margin: 0;
     min-height: 100vh;
@@ -423,19 +467,6 @@ audio {
     transform: translate(-50%, -50%);
     width: 300px;
     
-}
-#zpatky {
-    position: absolute;
-    top: 90%;
-    left: 10%;
-    
-    padding: 0.5rem 1rem;
-    font-size: 1rem;
-    background-color: #ff0000;
-    color: #fff;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
 }
 #metallica1 {
     width: 20rem;
@@ -923,8 +954,32 @@ body:has(#black1) .textalbum {
     }
 }
 
+.back-button {
+    position: fixed;
+    left: clamp(0.75rem, 2vw, 1.5rem);
+    bottom: clamp(0.75rem, 2vw, 1.5rem);
+    z-index: 2000;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-height: 2.75rem;
+    padding: 0.65rem 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 999px;
+    background: rgba(15, 0, 0, 0.92);
+    color: #fff;
+    font: 600 1rem/1 Arial, sans-serif;
+    cursor: pointer;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
 
+.back-button:hover {
+    background: #a00000;
+    transform: translateY(-2px);
+}
 
-
-
-
+.back-button:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 3px;
+}
