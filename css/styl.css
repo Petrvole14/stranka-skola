@@ -140,6 +140,7 @@ nav > img:hover {
     margin-top: -25rem;
     height: auto;
     z-index: -1;
+    
 }
 @view-transition {
     navigation: auto;
@@ -586,7 +587,7 @@ body:has(#master1) .textalbum {
         grid-template-columns: 1fr;
         gap: 2rem;
         padding: 2rem;
-    }
+    }}
 
     #master1 {
         max-width: 320px;
@@ -624,6 +625,306 @@ body:has(#master1) .textalbum {
         grid-row: 4;
         margin: 0 auto;
     }
+    body:has(#master1) main {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: min(40vw, 420px) minmax(300px, 700px);
+    align-items: center;
+    justify-content: center;
+    gap: 4rem;
+    padding: 4rem;
 }
+
+#master1 {
+    width: 100%;
+    height: auto;
+    max-height: 75vh;
+    object-fit: contain;
+    margin: 0;
+}
+
+#master2 {
+    width: auto;
+    margin: 0 0 1.5rem;
+    display: block;
+    text-align: left;
+    color: #fff;
+    font-family: meeeetal, sans-serif;
+    font-size: clamp(2rem, 5vw, 5rem);
+}
+
+body:has(#master1) .textalbum {
+    position: static;
+    transform: none;
+    max-width: 700px;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+    grid-column: 2;
+    grid-row: 2;
+}
+
+#master3 {
+    grid-column: 2;
+    grid-row: 3;
+    position: static;
+    width: min(100%, 700px);
+    margin: 1.5rem 0 0;
+    transform: none;
+}
+
+#justice1 {
+    width: 100%;
+    height: auto;
+    max-height: 75vh;
+    object-fit: contain;
+    margin: 0;
+}
+#justice2 {
+    width: auto;
+    margin: 0 0 1.5rem;
+    display: block;
+    text-align: left;
+    color: #fff;
+    font-family: meeeetal, sans-serif;
+    font-size: clamp(2rem, 5vw, 5rem);
+}
+#justice3 {
+    grid-column: 2;
+    grid-row: 3;
+    position: static;
+    width: min(100%, 700px);
+    margin: 1.5rem 0 0;
+    transform: none;
+}
+
+
+body:has(#justice1) {
+    margin: 0;
+    min-height: 100vh;
+    background: #120202;
+}
+
+body:has(#justice1) section,
+body:has(#justice1) main {
+    box-sizing: border-box;
+}
+
+body:has(#justice1) main {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: min(40vw, 420px) minmax(300px, 700px);
+    align-items: center;
+    justify-content: center;
+    gap: 4rem;
+    padding: 4rem;
+}
+
+#justice1 {
+    grid-column: 1;
+    grid-row: 1 / span 3;
+    width: 100%;
+    height: auto;
+    max-height: 75vh;
+    object-fit: contain;
+    margin: 0;
+}
+
+#justice2 {
+    grid-column: 2;
+    grid-row: 1;
+    align-self: end;
+    width: auto;
+    margin: 0 0 1.5rem;
+    display: block;
+    text-align: left;
+    color: #fff;
+    font-family: meeeetal, sans-serif;
+    font-size: clamp(2rem, 5vw, 5rem);
+}
+
+body:has(#justice1) .textalbum {
+    grid-column: 2;
+    grid-row: 2;
+    position: static;
+    transform: none;
+    max-width: 700px;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+}
+
+#justice3 {
+    grid-column: 2;
+    grid-row: 3;
+    position: static;
+    width: min(100%, 700px);
+    margin: 1.5rem 0 0;
+    transform: none;
+}
+
+@media (max-width: 800px) {
+    body:has(#justice1) main {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding: 2rem;
+    }
+
+    #justice1 {
+        grid-column: 1;
+        grid-row: 1;
+        max-width: 320px;
+        margin: 0 auto;
+    }
+
+    #justice2 {
+        grid-column: 1;
+        grid-row: 2;
+        text-align: center;
+    }
+
+    body:has(#justice1) .textalbum {
+        grid-column: 1;
+        grid-row: 3;
+        text-align: center;
+    }
+
+    #justice3 {
+        grid-column: 1;
+        grid-row: 4;
+        margin: 1.5rem auto 0;
+        text-align: center;
+    }
+    #black1 {
+        width: 100%;
+        height: auto;
+        max-height: 75vh;
+        object-fit: contain;
+        margin: 0;
+    }
+    #black2 {
+        width: auto;
+        margin: 0 0 1.5rem;
+        display: block;
+        text-align: left;
+        color: #fff;
+        font-family: meeeetal, sans-serif;
+        font-size: clamp(2rem, 5vw, 5rem);
+    }
+    #black3 {
+        grid-column: 2;
+        grid-row: 3;
+        position: static;
+        width: min(100%, 700px);
+        margin: 1.5rem 0 0;
+        transform: none;
+    }
+}
+
+
+body:has(#black1) {
+    margin: 0;
+    min-height: 100vh;
+    background: #120202;
+}
+
+body:has(#black1) section,
+body:has(#black1) main {
+    box-sizing: border-box;
+}
+
+body:has(#black1) main {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: min(40vw, 420px) minmax(300px, 700px);
+    align-items: center;
+    justify-content: center;
+    gap: 4rem;
+    padding: 4rem;
+}
+
+#black1 {
+    grid-column: 1;
+    grid-row: 1 / span 3;
+    width: 100%;
+    height: auto;
+    max-height: 75vh;
+    object-fit: contain;
+    margin: 0;
+}
+
+#black2 {
+    grid-column: 2;
+    grid-row: 1;
+    align-self: end;
+    width: auto;
+    margin: 0 0 1.5rem;
+    display: block;
+    text-align: left;
+    color: #fff;
+    font-family: meeeetal, sans-serif;
+    font-size: clamp(2rem, 5vw, 5rem);
+}
+
+body:has(#black1) .textalbum {
+    grid-column: 2;
+    grid-row: 2;
+    position: static;
+    transform: none;
+    max-width: 700px;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+}
+
+#black3 {
+    grid-column: 2;
+    grid-row: 3;
+    position: static;
+    width: min(100%, 700px);
+    margin: 1.5rem 0 0;
+    transform: none;
+}
+
+@media (max-width: 800px) {
+    body:has(#black1) main {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding: 2rem;
+    }
+
+    #black1 {
+        grid-column: 1;
+        grid-row: 1;
+        max-width: 320px;
+        margin: 0 auto;
+    }
+
+    #black2 {
+        grid-column: 1;
+        grid-row: 2;
+        text-align: center;
+    }
+
+    body:has(#black1) .textalbum {
+        grid-column: 1;
+        grid-row: 3;
+        text-align: center;
+    }
+
+    #black3 {
+        grid-column: 1;
+        grid-row: 4;
+        margin: 1.5rem auto 0;
+        text-align: center;
+    }
+}
+
+
+
+
 
 
