@@ -192,7 +192,7 @@ nav > img:hover {
     display: flex;
     justify-content: left;
     margin-left: 2.5rem;
-    margin-top: -42rem;
+    margin-top: -50rem;
     
     animation-delay: 4.5s;
     opacity: 1;
@@ -245,10 +245,10 @@ nav > a > img:hover {
     display: flex;
 }
 #secondmetal {
-    width: clamp(16rem, 35vw, 35rem);
+    width: clamp(20rem, 10vw, 10rem);
     height: auto;
     position: absolute;
-    top: 31%;
+    top: 25%;
     left: 50%;
     transform: translate(-50%, -50%);
     z-index: 1;
