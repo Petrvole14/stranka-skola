@@ -103,8 +103,8 @@ nav > img:hover {
     justify-content: center;
     align-items: center;
     height: 50vh;
-    animation: scale 2.5s ease-in-out forwards;
-    animation-delay: 2s;
+    
+    
     pointer-events: none;
 }
 #metallica {
@@ -133,8 +133,13 @@ nav > img:hover {
 }
 
 #ride-img {
-    width: 0.5rem;
+    width: 100rem;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-top: -25rem;
     height: auto;
+    z-index: -1;
 }
 @view-transition {
     navigation: auto;
@@ -186,10 +191,10 @@ nav > img:hover {
     display: flex;
     justify-content: left;
     margin-left: 2.5rem;
-    margin-top: -15rem;
-    animation: cliff 2s ease-in-out forwards;
+    margin-top: -42rem;
+    
     animation-delay: 4.5s;
-    opacity: 0;
+    opacity: 1;
 
     align-items: left;
     width: 20rem;
@@ -246,9 +251,9 @@ nav > a > img:hover {
     left: 50%;
     transform: translate(-50%, -50%);
     z-index: 1;
-    animation: cliff 2s ease-in-out forwards;
+    
     animation-delay: 4.5s;
-    opacity: 0;
+    opacity: 1;
 }
 #textmetal {
     font-family: meeeetal, sans-serif;
@@ -267,7 +272,7 @@ nav > a > img:hover {
     z-index: 10;
     animation: cliff 2s ease-in-out forwards;
     animation-delay: 4.5s;
-    opacity: 0;
+    opacity: 1;
 }
 @font-face {
     font-family: meeeetal;
@@ -367,8 +372,7 @@ nav > a > img:hover {
 }
 #body3  h1 {
     font-family: meeeetal, sans-serif;
-    font-size: clamp(1.1rem, 2vw, 1.6
-rem);
+    font-size: clamp(1.1rem, 2vw, 1.6rem);
     line-height: 1.7;
     letter-spacing: 0.05em;
     text-align: center;
@@ -398,7 +402,7 @@ rem);
     line-height: 1.7;
     letter-spacing: 0.05em;
     text-align: center;
-    color: #7e0707;
+    color: #fcfcfc;
     text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
     position: absolute;
     top: 50%;
@@ -475,5 +479,151 @@ audio {
     border-radius: 4px;
     
 }
+#ride1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-top: 1rem;
+    margin-left: 1rem;
+    }
+#ride2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-top: 1rem;
+    margin-left: 1rem;
+}
+#master1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-top: 1rem;
+    margin-left: 1rem;
     
+    grid-column: 1;
+    grid-row: 1 / span 3;
+}
+#master2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-top: 1rem;
+    margin-left: 1rem;
+    z-index: 1;
+
+    grid-column: 2;
+    grid-row: 1;
+    align-self: end;
+}
+
+/* Rozložení detailu alba Master of Puppets */
+body:has(#master1) {
+    margin: 0;
+    min-height: 100vh;
+    background: #120202;
+}
+
+body:has(#master1) section,
+body:has(#master1) main {
+    box-sizing: border-box;
+}
+
+body:has(#master1) main {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: min(40vw, 420px) minmax(300px, 700px);
+    align-items: center;
+    justify-content: center;
+    gap: 4rem;
+    padding: 4rem;
+}
+
+#master1 {
+    width: 100%;
+    height: auto;
+    max-height: 75vh;
+    object-fit: contain;
+    margin: 0;
+}
+
+#master2 {
+    width: auto;
+    margin: 0 0 1.5rem;
+    display: block;
+    text-align: left;
+    color: #fff;
+    font-family: meeeetal, sans-serif;
+    font-size: clamp(2rem, 5vw, 5rem);
+}
+
+body:has(#master1) .textalbum {
+    position: static;
+    transform: none;
+    max-width: 700px;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+    grid-column: 2;
+    grid-row: 2;
+}
+
+#master3 {
+    grid-column: 2;
+    grid-row: 3;
+    position: static;
+    width: min(100%, 700px);
+    margin: 1.5rem 0 0;
+    transform: none;
+}
+
+@media (max-width: 800px) {
+    body:has(#master1) main {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding: 2rem;
+    }
+
+    #master1 {
+        max-width: 320px;
+        margin: 0 auto;
+    }
+
+    #master2,
+    body:has(#master1) .textalbum {
+        text-align: center;
+    }
+    #master3 {
+        text-align: center;
+        margin-left: 5rem;
+    }
+    #master1,
+    #master2,
+    body:has(#master1) .textalbum,
+    #master3 {
+        grid-column: 1;
+    }
+
+    #master1 {
+        grid-row: 1;
+    }
+
+    #master2 {
+        grid-row: 2;
+    }
+
+    body:has(#master1) .textalbum {
+        grid-row: 3;
+    }
+
+    #master3 {
+        grid-row: 4;
+        margin: 0 auto;
+    }
+}
+
 
